@@ -41,6 +41,19 @@
   <meta name="msapplication-TileColor" content="#ffffff" />
   <meta name="msapplication-TileImage" content="img/favicon/ms-icon-144x144.png" />
   <meta name="theme-color" content="#ffffff" />
+  <style>
+    #mainNav .past-menu { min-width: 0; width: 8rem; padding: .25rem 0; background: #050f4a; border: 1px solid rgba(255,255,255,.15); border-radius: .25rem; }
+    #mainNav .past-menu .dropdown-item { color: #fff; text-align: center; font-weight: 700; letter-spacing: .05em; padding: .35rem 1rem; }
+    #mainNav .past-menu .dropdown-item:hover, #mainNav .past-menu .dropdown-item:focus { background: rgba(255,255,255,.15); color: #fff; }
+    @media (min-width: 992px) { #mainNav .past-menu { max-height: 70vh; overflow-y: auto; } }
+    .masthead .hero-logo { width: 180px; margin-bottom: 5.5rem; }
+    .masthead .hero-text { color: #212529; }
+    .masthead h1 { margin-bottom: .75rem; }
+    .masthead .hero-date { margin-top: 1.5rem; font-family: Montserrat, sans-serif; font-size: 1.75rem; line-height: 1.2; }
+    .masthead .hero-weekdays { display: block; font-size: .85rem; letter-spacing: .15em; text-transform: uppercase; opacity: .7; }
+    .masthead .hero-note { font-size: .9rem; margin: .5rem 0 0; }
+    @media (min-width: 992px) { .masthead .hero-logo { width: 256px; margin-bottom: 6rem; } .masthead .hero-date { font-size: 2rem; } }
+  </style>
 </head>
 
 <body id="page-top">
@@ -75,6 +88,25 @@
           <li class="nav-item mx-0 mx-lg-1">
             <a class="nav-link py-3 px-0 px-lg-3 rounded js-scroll-trigger" href="#partners">Partners</a>
           </li>
+          <li class="nav-item dropdown mx-0 mx-lg-1">
+            <a class="nav-link dropdown-toggle py-3 px-0 px-lg-3 rounded" href="#" id="pastDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Past Conferences</a>
+            <div class="dropdown-menu dropdown-menu-right past-menu" aria-labelledby="pastDropdown">
+              <a class="dropdown-item" href="/2026/">2026</a>
+              <a class="dropdown-item" href="/2025/">2025</a>
+              <a class="dropdown-item" href="/2024/">2024</a>
+              <a class="dropdown-item" href="/2023/">2023</a>
+              <a class="dropdown-item" href="/2022/">2022</a>
+              <a class="dropdown-item" href="/2021/">2021</a>
+              <a class="dropdown-item" href="/2020/">2020</a>
+              <a class="dropdown-item" href="/2019/">2019</a>
+              <a class="dropdown-item" href="/2018/">2018</a>
+              <a class="dropdown-item" href="/2017/">2017</a>
+              <a class="dropdown-item" href="/2016/">2016</a>
+              <a class="dropdown-item" href="/2015/">2015</a>
+              <a class="dropdown-item" href="/2014/">2014</a>
+              <a class="dropdown-item" href="/2013/">2013</a>
+            </div>
+          </li>
           <!--<li class="nav-item mx-0 mx-lg-1">
             <a class="nav-link py-3 px-0 px-lg-3 rounded js-scroll-trigger" href="#registration">Registration</a>
           </li>-->
@@ -86,21 +118,25 @@
   <!-- Header -->
   <header class="masthead bg-primary text-center">
     <div class="container"><br />
-      <img class="img-fluid mb-5 d-block mx-auto" src="img/logo.svg" alt="CloudBrew" width="256" />
-      <h1 class="text-uppercase mb-0">CloudBrew 2026</h1>
-      <h3 class="font-weight-light mb-0">The best two-day Azure community conference in Europe!</h3>
-      <h6 class="font-weight-light mb-0">Organized by AZUG, the Belgium Microsoft Azure User Group</h6>
-      <br />
-      <h3 class="font-weight-light mb-0">Thursday, December 09, 2027 - Friday, December 10, 2027</h3>
-      <hr class="dark mb-5">
-
-      <p style="margin-top: -25px;"><a href="CloudBrew2027.ics" style="color: black;">(here's an ICS file if you want to
-          add it to your calendar)</a></p>
-
-      <p style="color: black; font-size: 18px;">
-        <strong>Save the dates! <a href="https://www.azug.be/#newsletter">Join our newsletter</a> if you want to be
-          notified about CloudBrew.</strong>
-      </p>
+      <img class="hero-logo img-fluid d-block mx-auto" src="img/logo.svg" alt="CloudBrew" width="256" />
+      <div class="hero-text">
+        <h1 class="text-uppercase">CloudBrew 2027</h1>
+        <h3 class="font-weight-light mb-1">The best two-day Azure community conference in Europe!</h3>
+        <h6 class="font-weight-light mb-0">Organized by AZUG, the Belgium Microsoft Azure User Group</h6>
+        <p class="hero-date mb-4">
+          <span class="hero-weekdays">Thursday &ndash; Friday</span>
+          9&ndash;10 December 2027
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-dark btn-lg mr-lg-2 mb-2" href="https://www.azug.be/#newsletter">
+            <i class="fas fa-envelope mr-2"></i>Join our newsletter
+          </a>
+          <a class="btn btn-outline-dark btn-lg mb-2" href="CloudBrew2027.ics">
+            <i class="far fa-calendar-plus mr-2"></i>Add to calendar
+          </a>
+        </div>
+        <p class="hero-note">Save the dates! Join our newsletter to be notified about CloudBrew.</p>
+      </div>
 
       <!--<p style="color: black; font-size: 18px;">
             <strong>Call for Papers will open soon. Stay tuned!</strong>
@@ -110,10 +146,6 @@
         <i class="fas fa-thumbs-up mr-2"></i>
         Submit a session in our Call for Papers!
       </a>-->
-
-      <!--<p>
-        <a href="https://www.azug.be/#newsletter">Join our newsletter</a> if you want to be notified about CloudBrew.
-      </p>-->
 
       <!--<a class="btn btn-primary btn-xl" href="#registration">
         <i class="fas fa-thumbs-up mr-2"></i>
@@ -190,7 +222,7 @@
             Anything you are passionate about in these areas could have its place at CloudBrew!
             Make sure to submit more than one session! (2-3 is preferred)</p>
 
-          <p>We expect to confirm sessions by July 2026.</p>
+          <p>We expect to confirm sessions by July 2027.</p>
 
           <a class="btn btn-xl btn-light" href="https://sessionize.com/cloudbrew-2026/">
             <i class="fas fa-paper-plane mr-2"></i>
@@ -365,7 +397,7 @@
       <hr class="star-light mb-5">
       <p class="text-center text-white lead">We're looking forward to seeing you at CloudBrew! Join us for 2 days and 4
         tracks of Azure content in Europe!</p>
-      <p class="text-center text-white lead"><small>Ticket sales end December 10, 2025.</small></p>
+      <p class="text-center text-white lead"><small>Ticket sales end December 10, 2027.</small></p>
 
       <div class="bg-white">
         <link rel="stylesheet" type="text/css" href="https://pretix.eu/azug/cloudbrew2026/widget/v1.css">
